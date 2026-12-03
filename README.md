@@ -2,6 +2,7 @@
 
 - **Accepted to Transactions on Machine Learning Research (TMLR), Beyond PDF track.**
 - [OpenReview](https://openreview.net/forum?id=HGmCGa0Q3O) Page
+- [Interactive paper (TMLR Beyond PDF)](https://tmlr-beyond-pdf.org/accepted/HGmCGa0Q3O/)
 - [Project Website](https://azminewasi.github.io/research/macrocot/)
 - [Codebase in GitHub](https://github.com/azminewasi/MacroCoT)
 - [Blog in Substack](https://ciolresearchlab.substack.com/p/macrocot-teaching-ai-to-think-in)
